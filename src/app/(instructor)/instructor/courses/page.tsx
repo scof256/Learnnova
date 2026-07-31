@@ -3,7 +3,7 @@ import CourseList from '@/components/instructor/CourseList';
 import Link from 'next/link';
 import { Plus } from 'lucide-react';
 
-export const metadata = { title: 'My Courses | Learnova Instructor' };
+export const metadata = { title: 'My Courses | Dante Languages Africa Instructor' };
 
 export default function InstructorCoursesPage() {
   return (

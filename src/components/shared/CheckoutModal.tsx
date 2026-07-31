@@ -138,7 +138,7 @@ export default function CheckoutModal({ isOpen, onClose, course, onConfirm }: Ch
           </button>
           
           <p className="text-[10px] text-center text-slate-400 uppercase font-bold tracking-widest">
-            By clicking, you agree to Learnova's Terms of Service & Refund Policy
+            By clicking, you agree to Dante Languages Africa's Terms of Service & Refund Policy
           </p>
         </div>
       </div>

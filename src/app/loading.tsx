@@ -22,7 +22,7 @@ export default function GlobalLoading() {
 
         <div className="text-center">
           <h2 className="text-xl font-bold bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 bg-clip-text text-transparent tracking-tight font-satoshi">
-            Learnova
+            Dante Languages Africa
           </h2>
           <p className="text-[10px] text-slate-400 font-bold mt-1 tracking-widest uppercase animate-pulse duration-1000">
             Initializing workspace...

@@ -5,7 +5,7 @@ import StudentLayoutShell from '@/components/student/StudentLayoutShell';
 import SessionProviderWrapper from '@/components/layout/SessionProviderWrapper';
 
 export const metadata: Metadata = {
-  title: 'Student Dashboard | Learnova',
+  title: 'Student Dashboard | Dante Languages Africa',
   description: 'Manage your learning journey',
 };
 

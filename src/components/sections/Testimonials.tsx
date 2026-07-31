@@ -9,7 +9,7 @@ import { motion } from 'framer-motion';
 
 const testimonials = [
   {
-    content: "Learnova completely transformed my career. The courses are practical, up-to-date, and the instructors genuinely care about your progress.",
+    content: "Dante Languages Africa completely transformed my career. The courses are practical, up-to-date, and the instructors genuinely care about your progress.",
     author: "Alex Thompson",
     role: "Software Engineer",
     initial: "A",
@@ -96,7 +96,7 @@ export default function Testimonials() {
             </Reveal>
             <Reveal direction="up" delay={0.3}>
               <p className="mt-6 text-lg text-slate-600 font-manrope max-w-lg">
-                Join thousands of learners who have transformed their careers with Learnova.
+                Join thousands of learners who have transformed their careers with Dante Languages Africa.
               </p>
             </Reveal>
           </div>

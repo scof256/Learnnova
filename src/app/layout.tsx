@@ -14,8 +14,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Learnova - Learn New Skills",
-  description: "Learnova is a platform for learning new skills",
+  title: "Dante Languages Africa - Learn New Skills",
+  description: "Dante Languages Africa is a platform for learning new skills",
 };
 
 export default function RootLayout({

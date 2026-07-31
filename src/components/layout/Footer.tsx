@@ -128,7 +128,7 @@ export default function Footer() {
         {/* Copyright */}
         <div className="mt-8">
           <p className="text-center text-xs leading-5 text-slate-500 font-manrope">
-            &copy; {new Date().getFullYear()} Learnova. All rights reserved.
+            &copy; {new Date().getFullYear()} Dante Languages Africa. All rights reserved.
           </p>
         </div>
 

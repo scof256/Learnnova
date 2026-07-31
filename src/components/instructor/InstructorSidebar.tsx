@@ -72,7 +72,7 @@ export default function InstructorSidebar({ collapsed, setCollapsed }: Props) {
             <>
               <Image
                 src={NavLogo}
-                alt="Learnova"
+                alt="Dante Languages Africa"
                 height={28}
                 width={110}
                 className="h-7 w-auto object-contain shrink-0"

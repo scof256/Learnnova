@@ -1,7 +1,7 @@
 import SettingsPage from '@/components/shared/SettingsPage';
 import AdminHeader from '@/components/admin/AdminHeader';
 
-export const metadata = { title: 'Settings | Learnova Admin' };
+export const metadata = { title: 'Settings | Dante Languages Africa Admin' };
 
 // Accessible to all admins (not just super admin anymore)
 export default function AdminSettingsPage() {

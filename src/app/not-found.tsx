@@ -68,7 +68,7 @@ export default function NotFound() {
         {[
           { href: '/login', label: 'Sign In' },
           { href: '/signup', label: 'Sign Up' },
-          { href: '/instructor', label: 'Teach on Learnova' },
+          { href: '/instructor', label: 'Teach on Dante Languages Africa' },
         ].map(l => (
           <Link key={l.href} href={l.href} className="hover:text-slate-700 transition-colors underline underline-offset-2">
             {l.label}

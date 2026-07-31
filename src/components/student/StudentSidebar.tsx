@@ -69,7 +69,7 @@ export default function StudentSidebar({ collapsed, setCollapsed }: StudentSideb
         <Link href="/student" className="flex items-center gap-2 overflow-hidden">
           <Image 
             src={NavLogo} 
-            alt="Learnova Logo" 
+            alt="Dante Languages Africa Logo"
             width={collapsed ? 32 : 120} 
             height={32} 
             className={cn('h-8 w-auto object-contain transition-all duration-300', collapsed && 'scale-110')}

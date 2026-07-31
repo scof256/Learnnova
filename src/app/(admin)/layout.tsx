@@ -5,8 +5,8 @@ import SessionProviderWrapper from '@/components/layout/SessionProviderWrapper';
 
 
 export const metadata: Metadata = {
-  title: 'Admin Dashboard | Learnova',
-  description: 'Learnova platform administration',
+  title: 'Admin Dashboard | Dante Languages Africa',
+  description: 'Dante Languages Africa platform administration',
 };
 
 import AdminLayoutShell from '@/components/admin/AdminLayoutShell';

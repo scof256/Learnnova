@@ -1,5 +1,5 @@
 /**
- * Zod validation schemas for all forms in Learnova.
+ * Zod validation schemas for all forms in Dante Languages Africa.
  * Single source of truth for form validation rules.
  */
 import { z } from 'zod';

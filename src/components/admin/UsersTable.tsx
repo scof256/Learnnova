@@ -431,7 +431,7 @@ export default function UsersTable() {
                 <label className="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-2">Email Address *</label>
                 <input
                   type="email"
-                  placeholder="admin@learnova.com"
+                  placeholder="admin@dantelanguagesafrica.com"
                   value={createForm.email}
                   onChange={e => setCreateForm(f => ({ ...f, email: e.target.value }))}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-100 focus:border-indigo-300 transition-all"
