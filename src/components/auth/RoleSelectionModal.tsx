@@ -77,7 +77,7 @@ export default function RoleSelectionModal() {
           <div className="w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
             <GraduationCap className="w-8 h-8 text-yellow-600" />
           </div>
-          <h2 className="text-2xl font-bold text-slate-900">Welcome to Learnova!</h2>
+          <h2 className="text-2xl font-bold text-slate-900">Welcome to Dante Languages Africa!</h2>
           <p className="text-slate-500 mt-2">To personalize your experience, please tell us how you'd like to use the platform.</p>
         </div>
 

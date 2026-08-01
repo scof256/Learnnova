@@ -1,7 +1,7 @@
 import InstructorHeader from '@/components/instructor/InstructorHeader';
 import CreateCourseForm from '@/components/instructor/CreateCourseForm';
 
-export const metadata = { title: 'Create Course | Learnova Instructor' };
+export const metadata = { title: 'Create Course | Dante Languages Africa Instructor' };
 
 export default function CreateCoursePage() {
   return (

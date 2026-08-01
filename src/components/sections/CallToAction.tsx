@@ -18,7 +18,7 @@ export default function CallToAction() {
             </Reveal>
             <Reveal direction="up" delay={0.2}>
               <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-slate-300 font-manrope">
-                Join thousands of learners already transforming their careers on Learnova. Your first course is on us.
+                Join thousands of learners already transforming their careers on Dante Languages Africa. Your first course is on us.
               </p>
             </Reveal>
             <div className="mt-10 flex items-center justify-center">

@@ -71,7 +71,7 @@ export default function AdminSidebar({ collapsed, setCollapsed }: AdminSidebarPr
         <Link href="/admin" className="flex items-center gap-2">
           <Image
             src={NavLogo}
-            alt="Learnova Logo"
+            alt="Dante Languages Africa Logo"
             width={collapsed ? 32 : 120}
             height={32}
             className={cn('h-8 w-auto object-contain transition-all', collapsed && 'mx-auto')}

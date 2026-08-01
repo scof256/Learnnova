@@ -1,7 +1,7 @@
 import AdminHeader from '@/components/admin/AdminHeader';
 import CategoriesManager from '@/components/admin/CategoriesManager';
 
-export const metadata = { title: 'Categories | Learnova Admin' };
+export const metadata = { title: 'Categories | Dante Languages Africa Admin' };
 
 export default function AdminCategoriesPage() {
   return (

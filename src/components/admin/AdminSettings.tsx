@@ -8,9 +8,9 @@ const systemSettings = [
     section: 'Platform Configuration',
     icon: Globe,
     items: [
-      { label: 'Platform Name', value: 'Learnova', type: 'text' },
-      { label: 'Support Email', value: 'support@learnova.com', type: 'email' },
-      { label: 'Platform URL', value: 'https://learnova.com', type: 'url' },
+      { label: 'Platform Name', value: 'Dante Languages Africa', type: 'text' },
+      { label: 'Support Email', value: 'support@dantelanguagesafrica.com', type: 'email' },
+      { label: 'Platform URL', value: 'https://dantelanguagesafrica.com', type: 'url' },
     ],
   },
   {

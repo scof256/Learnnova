@@ -1,7 +1,7 @@
 import AdminHeader from '@/components/admin/AdminHeader';
 import CoursesTable from '@/components/admin/CoursesTable';
 
-export const metadata = { title: 'Courses | Learnova Admin' };
+export const metadata = { title: 'Courses | Dante Languages Africa Admin' };
 
 export default function AdminCoursesPage() {
   return (

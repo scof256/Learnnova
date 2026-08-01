@@ -87,7 +87,7 @@ export default function SignupPage() {
         
         {/* Footer */}
         <div className="relative z-10 flex gap-6 text-sm text-slate-400">
-            <span>© 2026 Learnova</span>
+            <span>© 2026 Dante Languages Africa</span>
         </div>
       </div>
 

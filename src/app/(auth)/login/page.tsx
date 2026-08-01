@@ -45,7 +45,7 @@ export default function LoginPage() {
 
         {/* Footer */}
         <div className="relative z-10 flex gap-6 text-sm text-slate-400">
-            <span>© 2026 Learnova</span>
+            <span>© 2026 Dante Languages Africa</span>
             <a href="#" className="hover:text-white transition-colors">Privacy</a>
             <a href="#" className="hover:text-white transition-colors">Terms</a>
         </div>

@@ -1,7 +1,7 @@
 import AdminHeader from '@/components/admin/AdminHeader';
 import UsersTable from '@/components/admin/UsersTable';
 
-export const metadata = { title: 'Users | Learnova Admin' };
+export const metadata = { title: 'Users | Dante Languages Africa Admin' };
 
 export default function AdminUsersPage() {
   return (

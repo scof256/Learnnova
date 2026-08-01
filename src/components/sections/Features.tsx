@@ -35,7 +35,7 @@ export default function Features() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-20">
           <Reveal direction="up" delay={0.1}>
-            <span className="text-yellow-500 font-bold tracking-wider text-sm uppercase font-satoshi block mb-4">Why Learnova</span>
+            <span className="text-yellow-500 font-bold tracking-wider text-sm uppercase font-satoshi block mb-4">Why Dante Languages Africa</span>
           </Reveal>
           <Reveal direction="up" delay={0.2}>
             <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-5xl font-satoshi">

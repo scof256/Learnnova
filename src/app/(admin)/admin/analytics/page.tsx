@@ -1,7 +1,7 @@
 import AdminHeader from '@/components/admin/AdminHeader';
 import AnalyticsDashboard from '@/components/admin/AnalyticsDashboard';
 
-export const metadata = { title: 'Analytics | Learnova Admin' };
+export const metadata = { title: 'Analytics | Dante Languages Africa Admin' };
 
 export default function AdminAnalyticsPage() {
   return (

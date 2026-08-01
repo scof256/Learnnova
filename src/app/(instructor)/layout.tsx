@@ -4,7 +4,7 @@ import { redirect } from 'next/navigation';
 import SessionProviderWrapper from '@/components/layout/SessionProviderWrapper';
 
 export const metadata: Metadata = {
-  title: 'Instructor Dashboard | Learnova',
+  title: 'Instructor Dashboard | Dante Languages Africa',
   description: 'Manage your courses and students',
 };
 

@@ -1,10 +1,10 @@
 /**
- * Centralized API client for Learnova frontend.
+ * Centralized API client for Dante Languages Africa frontend.
  * All backend calls go through this module.
  */
 
 const BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
-console.log('🚀 Learnova API Client initialized with BASE_URL:', BASE_URL);
+console.log('🚀 Dante Languages Africa API Client initialized with BASE_URL:', BASE_URL);
 
 type RequestOptions = {
   method?: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE';
